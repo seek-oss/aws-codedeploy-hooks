@@ -18,7 +18,7 @@
   "devDependencies": {
     "@types/node": "24.19.2",
     "rolldown": "1.0.1",
-    "skuba": "16.4.2"
+    "skuba": "16.5.0"
   },
   "engines": {
     "node": ">=22.14.0"
