@@ -1,5 +1,11 @@
 # @seek/aws-codedeploy-infra
 
+## 5.0.1
+
+### Patch Changes
+
+- **deps:** @seek/logger ^13.0.0 ([#274](https://github.com/seek-oss/aws-codedeploy-hooks/pull/274) [`ecec51b`](https://github.com/seek-oss/aws-codedeploy-hooks/commit/ecec51bd161ae38f82ac430146a373e3e4a38b1c))
+
 ## 5.0.0
 
 ### Major Changes
