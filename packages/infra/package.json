@@ -42,7 +42,7 @@
     "codegen": "skuba node cli/codegen"
   },
   "dependencies": {
-    "@seek/logger": "^12.0.0",
+    "@seek/logger": "^13.0.0",
     "@types/aws-lambda": "^8.10.130",
     "aws-cdk-lib": "^2.224.0",
     "constructs": "^10.3.0",
