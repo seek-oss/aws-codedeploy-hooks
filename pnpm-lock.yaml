@@ -24,8 +24,8 @@ importers:
         specifier: 3.998.0
         version: 3.998.0
       '@seek/logger':
-        specifier: ^12.0.0
-        version: 12.1.0
+        specifier: ^13.0.0
+        version: 13.0.0
       '@types/aws-lambda':
         specifier: ^8.10.130
         version: 8.10.164
@@ -45,8 +45,8 @@ importers:
   packages/infra:
     dependencies:
       '@seek/logger':
-        specifier: ^12.0.0
-        version: 12.1.0
+        specifier: ^13.0.0
+        version: 13.0.0
       '@types/aws-lambda':
         specifier: ^8.10.130
         version: 8.10.164
@@ -1384,8 +1384,8 @@ packages:
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
 
-  '@seek/logger@12.1.0':
-    resolution: {integrity: sha512-YWjLVJeKnjzrJnGuO6FSw/2T5bXa8SeZvz6Zfh5vx1Yxfpatp5NrDsNd/ekRI43Ni5D0IUYT/km4MJxutk38iw==}
+  '@seek/logger@13.0.0':
+    resolution: {integrity: sha512-7qmLuPGp6u20vh855ZbJJ8klG6nkgFA5rQlq1640to/qqhaYaCpNSYkllmOK/q/n6uYShiHafA1AJGWLVFM0Kw==}
     engines: {node: '>=22.14.0'}
 
   '@semantic-release/commit-analyzer@13.0.1':
@@ -2515,6 +2515,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -3576,6 +3577,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -6278,7 +6280,7 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@seek/logger@12.1.0':
+  '@seek/logger@13.0.0':
     dependencies:
       '@pinojs/redact': 0.4.0
       dtrim: 1.13.3
